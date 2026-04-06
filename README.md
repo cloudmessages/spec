@@ -17,6 +17,6 @@ Key documents:
 - `specs/cloudqueries/spec.md`
 - `specs/cloudqueryresults/spec.md`
 
-See also `cloudmessages/website` and `cloudmessages/governance`.
+See also `cloudmessages/cloudmessages.github.io` and `cloudmessages/governance`.
 
 Acknowledgements: CloudEvents, Event Modelling, CQRS, and Domain-Driven Design.
